@@ -1,8 +1,8 @@
 <div align="center">
 
-# Emery Mugisha
+<img width="100%" alt="Emery Mugisha" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Emery%20Mugisha&fontSize=50&fontColor=ffffff&animation=fadeIn" />
 
-### Software Engineer · Full-Stack Developer
+<img alt="Software Engineer, Full-Stack Developer" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&center=true&vCenter=true&width=500&lines=Software+Engineer;Full-Stack+Developer;Building+solutions+for+real+problems" />
 
 I turn complex real-world problems into simple, effective software.
 
@@ -77,3 +77,5 @@ I turn complex real-world problems into simple, effective software.
 ![Profile views](https://komarev.com/ghpvc/?username=Mugishaemery&style=flat-square&color=blue)
 
 </div>
+
+<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" />
