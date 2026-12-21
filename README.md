@@ -1,32 +1,29 @@
 <div align="center">
 
-<img width="100%" alt="Emery Mugisha" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Emery%20Mugisha&fontSize=50&fontColor=ffffff&animation=fadeIn" />
+<img alt="Emery Mugisha" src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=28&duration=3000&pause=2000&color=39FF14&center=true&vCenter=true&width=500&height=80&lines=EMERY+MUGISHA" />
 
-<img alt="Software Engineer, Full-Stack Developer" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&center=true&vCenter=true&width=500&lines=Software+Engineer;Full-Stack+Developer;Building+solutions+for+real+problems" />
+<img alt="Software Engineer, Full-Stack Developer" src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&pause=1000&color=00E5FF&center=true&vCenter=true&width=500&lines=SOFTWARE+ENGINEER;FULL-STACK+DEVELOPER;BUILDING+REAL-WORLD+SOLUTIONS" />
 
-I turn complex real-world problems into simple, effective software.
+`░▒▓█ PLAYER 1 READY █▓▒░`
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/emerymu/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mugishaemery01@gmail.com)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/_____emery_)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/emerymu/)
+[![Email](https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mugishaemery01@gmail.com)
+[![Instagram](https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/_____emery_)
 
 </div>
 
----
+## 👾 PLAYER PROFILE
 
-## About Me
+- 🎓 **Class:** Final-year Software Engineering student, INES-Ruhengeri, Rwanda
+- 🔭 **Current quest:** Building AutoParts RW
+- 🌱 **Leveling up:** React, Node.js, JavaScript, PHP, Python, databases
+- 🤝 **Co-op mode:** Open to collaborating on real-world projects
 
-- 🎓 Final-year Software Engineering student at **INES-Ruhengeri**, Rwanda
-- 🔭 Currently building **AutoParts RW**
-- 🌱 Growing my skills in React, Node.js, JavaScript, PHP, Python and databases
-- 🤝 Open to collaborating on real-world software projects
-- 💬 Ask me about full-stack development, web applications and database systems
+## 🏆 FEATURED QUEST
 
-## Featured Project
+**Umuganda Smart Service Request Platform** · [▶ PLAY DEMO](https://umuganda-smart-plattform.rf.gd)
 
-**Umuganda Smart Service Request Platform** · [Live demo](https://umuganda-smart-plattform.rf.gd)
-
-## Tech Stack
+## 🎒 INVENTORY
 
 **Languages**<br>
 ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
@@ -56,7 +53,7 @@ I turn complex real-world problems into simple, effective software.
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 
-**Tools & Deployment**<br>
+**Tools**<br>
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
@@ -65,17 +62,17 @@ I turn complex real-world problems into simple, effective software.
 ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
-## GitHub Stats
+## 📊 HIGH SCORES
 
 <div align="center">
 
-<img height="165" alt="GitHub stats" src="https://github-readme-stats.shion.dev/api?username=Mugishaemery&theme=tokyonight&hide_border=true&include_all_commits=true" />
-<img height="165" alt="Top languages" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Mugishaemery&theme=tokyonight&hide_border=true&layout=compact" />
+<img height="165" alt="GitHub stats" src="https://github-readme-stats.shion.dev/api?username=Mugishaemery&theme=chartreuse-dark&hide_border=true&include_all_commits=true" />
+<img height="165" alt="Top languages" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Mugishaemery&theme=chartreuse-dark&hide_border=true&layout=compact" />
 
-<img alt="GitHub streak" src="https://streak-stats.demolab.com/?user=Mugishaemery&theme=tokyonight&hide_border=true" />
+<img alt="GitHub streak" src="https://streak-stats.demolab.com/?user=Mugishaemery&theme=chartreuse-dark&hide_border=true" />
 
-![Profile views](https://komarev.com/ghpvc/?username=Mugishaemery&style=flat-square&color=blue)
+![Profile views](https://komarev.com/ghpvc/?username=Mugishaemery&style=flat-square&color=brightgreen)
+
+`░▒▓█ THANKS FOR PLAYING █▓▒░`
 
 </div>
-
-<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" />
