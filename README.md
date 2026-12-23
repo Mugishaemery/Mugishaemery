@@ -62,10 +62,9 @@ Turning complex real-world problems into simple, effective software.
 
 <div align="center">
 
-<img height="165" alt="GitHub stats" src="https://github-readme-stats.shion.dev/api?username=Mugishaemery&theme=dark&hide_border=true&include_all_commits=true&count_private=false" />
-<img height="165" alt="Top languages" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Mugishaemery&theme=dark&hide_border=true&layout=compact" />
+<img height="165" alt="GitHub stats" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Mugishaemery&theme=github_dark" />
+<img height="165" alt="Top languages" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Mugishaemery&theme=github_dark" />
 
 <img alt="GitHub streak" src="https://streak-stats.demolab.com/?user=Mugishaemery&theme=dark&hide_border=true" />
 
-<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=100&section=footer" />
 </div>
