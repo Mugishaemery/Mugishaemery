@@ -3,6 +3,9 @@
 <img width="100%" alt="Emery Mugisha" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=180&section=header&text=Emery%20Mugisha&fontColor=ffffff&fontSize=42&animation=fadeIn" />
 
 <img alt="Software Engineer, Full-Stack Developer" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=2563EB&center=true&vCenter=true&width=500&lines=Software+Engineer;Full-Stack+Developer;Currently+building+AutoParts+RW" />
+
+<br/>
+
 Turning complex real-world problems into simple, effective software.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/emerymu/)
@@ -32,7 +35,7 @@ Turning complex real-world problems into simple, effective software.
 
 ### Frontend
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwindcss&logoColor=white)
 
@@ -58,6 +61,7 @@ Turning complex real-world problems into simple, effective software.
 ![Apache](https://img.shields.io/badge/Apache-D42029?style=flat-square&logo=apache&logoColor=white)
 ![Netlify](https://img.shields.io/badge/Netlify-000000?style=flat-square&logo=netlify&logoColor=00C7B7)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+
 ## GitHub Stats
 
 <div align="center">
@@ -68,3 +72,5 @@ Turning complex real-world problems into simple, effective software.
 <img alt="GitHub streak" src="https://streak-stats.demolab.com/?user=Mugishaemery&theme=dark&hide_border=true" />
 
 </div>
+
+<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=100&section=footer" />
