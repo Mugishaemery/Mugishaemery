@@ -2,7 +2,7 @@
 
 <img width="100%" alt="Emery Mugisha" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=180&section=header&text=Emery%20Mugisha&fontColor=ffffff&fontSize=42&animation=fadeIn" />
 
-<img alt="Software Engineer, Full-Stack Developer" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=2563EB&center=true&vCenter=true&width=500&lines=Software+Engineer;Full-Stack+Developer;Currently+building+AutoParts+RW" />
+<img alt="Software Engineer, Full-Stack Developer" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=2563EB&center=true&vCenter=true&width=500&lines=Software+Engineer;Full-Stack+Developer;Currently+building+AutoParts+RW;And+DigiForge+Africa" />
 
 <br/>
 
